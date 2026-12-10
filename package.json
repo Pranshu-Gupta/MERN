@@ -16,7 +16,7 @@
     "axios": "^0.19.2",
     "bcryptjs": "^2.4.3",
     "config": "^3.3.1",
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "express-validator": "^6.6.0",
     "gravatar": "^1.8.0",
     "ionic": "^5.4.16",
@@ -30,7 +30,7 @@
     "redux-devtools-extension": "^2.13.8",
     "redux-thunk": "^2.3.0",
     "request": "^2.88.2",
-    "serve": "^11.3.2"
+    "serve": "^14.2.8"
   },
   "devDependencies": {
     "concurrently": "^5.2.0",
