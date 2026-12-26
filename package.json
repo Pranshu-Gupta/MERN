@@ -22,7 +22,7 @@
     "ionic": "^5.4.16",
     "jsonwebtoken": "^8.5.1",
     "moment": "^2.27.0",
-    "mongoose": "^5.9.20",
+    "mongoose": "^9.13.4",
     "react-moment": "^0.9.7",
     "react-redux": "^7.2.0",
     "react-router-dom": "^5.2.0",
